@@ -1,0 +1,135 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": {
+        "fields": [
+          "url",
+          "title",
+          "categoryTitle",
+          "statusTitle",
+          "startPrice",
+          "pricePeriod",
+          "region",
+          "locality",
+          "areaSqm",
+          "areaHa",
+          "pricePerSqm",
+          "tenderEndDate",
+          "auctionDate",
+          "sellerName"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "url": {
+            "label": "Link",
+            "format": "link"
+          },
+          "startPrice": {
+            "label": "Start price, UAH",
+            "format": "number"
+          },
+          "pricePerSqm": {
+            "label": "UAH per sq m",
+            "format": "number"
+          },
+          "tenderEndDate": {
+            "label": "Apply until",
+            "format": "date"
+          },
+          "auctionDate": {
+            "label": "Auction date",
+            "format": "date"
+          }
+        }
+      }
+    },
+    "land": {
+      "title": "Land plots",
+      "transformation": {
+        "fields": [
+          "url",
+          "title",
+          "categoryTitle",
+          "region",
+          "locality",
+          "areaHa",
+          "cadastralNumbers",
+          "startPrice",
+          "pricePerHa",
+          "pricePeriod",
+          "leaseDuration",
+          "auctionDate"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "url": {
+            "label": "Link",
+            "format": "link"
+          },
+          "startPrice": {
+            "label": "Start price, UAH",
+            "format": "number"
+          },
+          "pricePerHa": {
+            "label": "UAH per ha",
+            "format": "number"
+          },
+          "auctionDate": {
+            "label": "Auction date",
+            "format": "date"
+          }
+        }
+      }
+    },
+    "results": {
+      "title": "Results and winners",
+      "transformation": {
+        "fields": [
+          "url",
+          "title",
+          "statusTitle",
+          "startPrice",
+          "finalPrice",
+          "priceChangePercent",
+          "bidsCount",
+          "winnerType",
+          "winnerName",
+          "winnerEdrpou",
+          "contractDate"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "url": {
+            "label": "Link",
+            "format": "link"
+          },
+          "startPrice": {
+            "label": "Start price",
+            "format": "number"
+          },
+          "finalPrice": {
+            "label": "Final price",
+            "format": "number"
+          },
+          "priceChangePercent": {
+            "label": "Change, %",
+            "format": "number"
+          },
+          "contractDate": {
+            "label": "Contract signed",
+            "format": "date"
+          }
+        }
+      }
+    }
+  }
+}

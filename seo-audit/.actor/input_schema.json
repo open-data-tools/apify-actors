@@ -1,0 +1,39 @@
+{
+  "title": "SEO audit",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "startUrls": {
+      "title": "Pages or websites to audit",
+      "type": "array",
+      "description": "Page addresses, one per line. A bare domain like example.com is audited from its home page.",
+      "editor": "stringList",
+      "prefill": ["https://apify.com"]
+    },
+    "maxPagesPerSite": {
+      "title": "Pages per website",
+      "type": "integer",
+      "description": "1 audits only the address you gave. A higher number also follows internal links from it and audits up to this many pages of the same site.",
+      "default": 1,
+      "minimum": 1,
+      "maximum": 1000
+    },
+    "maxConcurrency": {
+      "title": "Parallel requests",
+      "type": "integer",
+      "description": "How many pages are loaded at the same time. Keep it low to be gentle with small sites.",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 20
+    },
+    "timeoutSecs": {
+      "title": "Timeout per page (seconds)",
+      "type": "integer",
+      "description": "How long to wait for one page before giving up on it.",
+      "default": 30,
+      "minimum": 5,
+      "maximum": 120
+    }
+  },
+  "required": ["startUrls"]
+}

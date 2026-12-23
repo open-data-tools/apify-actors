@@ -1,0 +1,25 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": { "fields": ["url", "statusCode", "score", "aiReadinessScore", "issuesCount", "title", "metaDescriptionLength", "h1Count", "wordCount", "error"] },
+      "display": {
+        "component": "table",
+        "properties": {
+          "url": { "label": "Page", "format": "link" },
+          "statusCode": { "label": "Status", "format": "number" },
+          "score": { "label": "SEO score", "format": "number" },
+          "aiReadinessScore": { "label": "AI readiness", "format": "number" },
+          "issuesCount": { "label": "Issues", "format": "object" },
+          "title": { "label": "Title" },
+          "metaDescriptionLength": { "label": "Description length", "format": "number" },
+          "h1Count": { "label": "H1", "format": "number" },
+          "wordCount": { "label": "Words", "format": "number" },
+          "error": { "label": "Error" }
+        }
+      }
+    }
+  }
+}

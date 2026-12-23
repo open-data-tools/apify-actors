@@ -1,0 +1,229 @@
+{
+  "title": "Prozorro.Sale auctions",
+  "description": "Search Ukrainian state, municipal and bank-asset auctions on Prozorro.Sale, or fetch specific lots by ID.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "categories": {
+      "title": "Auction categories",
+      "type": "array",
+      "description": "Which kinds of auctions to return. Leave empty for all.",
+      "editor": "select",
+      "items": {
+        "type": "string",
+        "enum": [
+          "smallPrivatization",
+          "largePrivatization",
+          "landSell",
+          "landRental",
+          "legitimatePropertyLease",
+          "commercialPropertyLease",
+          "commercialSell",
+          "basicSell",
+          "bankAssets",
+          "timber",
+          "railwayCargo",
+          "subsoil",
+          "other"
+        ],
+        "enumTitles": [
+          "Small privatization (state & municipal property)",
+          "Large privatization",
+          "Land sale",
+          "Land lease",
+          "State/municipal property lease",
+          "Commercial property lease",
+          "Commercial sale",
+          "Basic sale (alienation of assets)",
+          "Bank assets (Deposit Guarantee Fund)",
+          "Timber",
+          "Railway cargo / wagons",
+          "Subsoil use permits",
+          "Other"
+        ]
+      },
+      "default": [],
+      "sectionCaption": "What to search",
+      "sectionDescription": "Pick the kind of lots and how far back to look. Leave filters empty to get everything.",
+      "prefill": []
+    },
+    "onlyOpen": {
+      "title": "Only lots open for applications",
+      "type": "boolean",
+      "description": "Return only published lots that are still open: being edited by the organizer (active_rectification) or accepting applications (active_tendering). Turn off to get every status, including finished, sold and cancelled auctions.",
+      "default": true
+    },
+    "statuses": {
+      "title": "Statuses (advanced)",
+      "type": "array",
+      "description": "Exact Prozorro.Sale statuses, used only when 'Only lots open for applications' is off. Examples: active_rectification, active_tendering, active_auction, active_qualification, active_awarded, pending_payment, complete, unsuccessful, cancelled. Leave empty for all.",
+      "editor": "stringList",
+      "default": []
+    },
+    "daysBack": {
+      "title": "Look back (days)",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 365,
+      "description": "Scan auctions created or updated in the last N days.",
+      "default": 7
+    },
+    "regions": {
+      "title": "Regions (oblasts)",
+      "type": "array",
+      "description": "Region names in English or Ukrainian, e.g. 'Kyiv', 'Lviv', 'Одеська'. Matches the location of the asset (or of the seller if the asset has no address). Leave empty for all of Ukraine.",
+      "editor": "stringList",
+      "default": [],
+      "sectionCaption": "Filters",
+      "sectionDescription": "Narrow the results. Every filter you fill must match."
+    },
+    "keywords": {
+      "title": "Keywords",
+      "type": "array",
+      "description": "Words to look for in the title or description (case-insensitive), e.g. 'склад', 'АЗС', 'земельна ділянка'. See 'Keyword match' for any/all.",
+      "editor": "stringList",
+      "default": []
+    },
+    "keywordsMode": {
+      "title": "Keyword match",
+      "type": "string",
+      "editor": "select",
+      "enum": [
+        "any",
+        "all"
+      ],
+      "enumTitles": [
+        "Any keyword (OR)",
+        "All keywords (AND)"
+      ],
+      "default": "any",
+      "description": "Return lots that contain at least one keyword (any) or every keyword (all)."
+    },
+    "excludeKeywords": {
+      "title": "Exclude keywords",
+      "type": "array",
+      "editor": "stringList",
+      "default": [],
+      "description": "Skip lots whose title or description contains any of these words, e.g. 'аварійн' to drop buildings in emergency condition."
+    },
+    "minPrice": {
+      "title": "Minimum start price (UAH)",
+      "type": "integer",
+      "minimum": 0,
+      "description": "Skip lots with a lower start price. For leases the price is the rent per period (usually per month)."
+    },
+    "maxPrice": {
+      "title": "Maximum start price (UAH)",
+      "type": "integer",
+      "minimum": 0,
+      "description": "Skip lots with a higher start price. For leases the price is the rent per period (usually per month)."
+    },
+    "minAreaSqm": {
+      "title": "Minimum area (sq m)",
+      "type": "integer",
+      "minimum": 0,
+      "description": "For buildings and premises. Lots without a known area are skipped when this is set."
+    },
+    "maxAreaSqm": {
+      "title": "Maximum area (sq m)",
+      "type": "integer",
+      "minimum": 0,
+      "description": "For buildings and premises. Lots without a known area are skipped when this is set."
+    },
+    "minAreaHa": {
+      "title": "Minimum land area (ha)",
+      "type": "string",
+      "editor": "textfield",
+      "description": "For land plots, in hectares, decimals allowed (e.g. '0.5'). Lots without a known land area are skipped when this is set."
+    },
+    "maxAreaHa": {
+      "title": "Maximum land area (ha)",
+      "type": "string",
+      "editor": "textfield",
+      "description": "For land plots, in hectares, decimals allowed (e.g. '10'). Lots without a known land area are skipped when this is set."
+    },
+    "classificationCodes": {
+      "title": "Asset classification codes (CAV)",
+      "type": "array",
+      "editor": "stringList",
+      "default": [],
+      "description": "CAV codes or prefixes, e.g. '06000000-2' (land), '04000000-8' (real estate), '0423' (office buildings), '34' (vehicles). A lot matches if any of its items starts with one of the codes."
+    },
+    "organizerCodes": {
+      "title": "Organizer EDRPOU codes",
+      "type": "array",
+      "editor": "stringList",
+      "default": [],
+      "description": "8-digit EDRPOU codes of the seller or the asset holder, e.g. the State Property Fund (00032945) or a city council. Leave empty for all organizers."
+    },
+    "auctionDateFrom": {
+      "title": "Auction date from",
+      "type": "string",
+      "editor": "datepicker",
+      "description": "Only lots whose auction starts on or after this day (UTC), format YYYY-MM-DD."
+    },
+    "auctionDateTo": {
+      "title": "Auction date to",
+      "type": "string",
+      "editor": "datepicker",
+      "description": "Only lots whose auction starts on or before this day (UTC), format YYYY-MM-DD."
+    },
+    "onlyNew": {
+      "title": "Only new since last run (monitoring)",
+      "type": "boolean",
+      "description": "Remember lots already returned and skip them on the next runs. Use with a schedule to get only new lots each time.",
+      "default": false,
+      "sectionCaption": "Monitoring and alerts",
+      "sectionDescription": "Schedule the Actor (for example every morning) and get only new lots, straight to Telegram or your own system."
+    },
+    "telegramBotToken": {
+      "title": "Telegram bot token",
+      "type": "string",
+      "editor": "textfield",
+      "isSecret": true,
+      "description": "Optional. Token of your own bot from @BotFather. Each saved lot is sent as a message (up to 25 per run, then a summary with a link to all results)."
+    },
+    "telegramChatId": {
+      "title": "Telegram chat ID",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Chat, group or channel ID that should receive the alerts, e.g. 123456789 or @mychannel. Add your bot to the group or channel first."
+    },
+    "webhookUrl": {
+      "title": "Webhook URL",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Optional. At the end of the run, the saved lots are POSTed here as one JSON object {count, auctions: [...]}. Works with Make, Zapier, n8n or your own API."
+    },
+    "auctionIds": {
+      "title": "Auction IDs or links (details mode)",
+      "type": "array",
+      "editor": "stringList",
+      "default": [],
+      "sectionCaption": "Advanced",
+      "sectionDescription": "Details mode, limits and output options.",
+      "description": "Get specific auctions instead of searching, e.g. 'SPE001-UA-20261220-97612' or a prozorro.sale/auction/... link. When filled, the search filters above are not used."
+    },
+    "maxItems": {
+      "title": "Max results",
+      "type": "integer",
+      "minimum": 1,
+      "description": "Stop after this many auctions are saved.",
+      "default": 100
+    },
+    "maxScanned": {
+      "title": "Max records to scan",
+      "type": "integer",
+      "minimum": 100,
+      "description": "Safety limit on how many API records to read before stopping, even if fewer results matched.",
+      "default": 20000
+    },
+    "includeDocuments": {
+      "title": "Include document and photo links",
+      "type": "boolean",
+      "description": "Add links to the public photos and documents (notices, technical passports).",
+      "default": true
+    }
+  },
+  "required": []
+}

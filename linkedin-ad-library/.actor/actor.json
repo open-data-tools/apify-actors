@@ -1,0 +1,14 @@
+{
+  "actorSpecification": 1,
+  "name": "linkedin-ad-library-scraper",
+  "title": "LinkedIn Ad Library Scraper - Ads, Impressions & Targeting",
+  "description": "Scrape LinkedIn Ad Library ads by company, keyword or payer. All formats incl. thought leader, video, carousel, document. Payer, run dates, impressions by country, full targeting, video files. Monitor new ads. No login.",
+  "version": "0.1",
+  "buildTag": "latest",
+  "input": "./input_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile",
+  "output": "./output_schema.json"
+}

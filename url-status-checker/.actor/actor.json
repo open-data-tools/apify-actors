@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "name": "bulk-url-status-checker",
+  "title": "Bulk URL Status & Redirect Checker - Find Broken Links",
+  "description": "Check thousands of URLs at once: HTTP status code, full redirect chain (301, 302, 307, 308), final URL, redirect loops, response time and broken links (404, 5xx, DNS and SSL errors). One flat table, ready for SEO audits and site migrations.",
+  "version": "0.1",
+  "buildTag": "latest",
+  "defaultMemoryMbytes": 256,
+  "input": "./input_schema.json",
+  "storages": { "dataset": "./dataset_schema.json" },
+  "dockerfile": "../Dockerfile",
+  "output": "./output_schema.json"
+}

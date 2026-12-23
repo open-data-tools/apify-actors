@@ -1,0 +1,210 @@
+[
+  {
+    "url": "https://good.example/",
+    "checkedAt": "2026-12-21T20:05:59+00:00",
+    "finalUrl": "https://good.example/",
+    "statusCode": 200,
+    "redirects": 0,
+    "responseTimeMs": 0,
+    "contentType": "text/html",
+    "isHtml": true,
+    "title": "Handmade Oak Tables and Chairs | Good Shop",
+    "titleLength": 42,
+    "metaDescription": "Solid oak tables and chairs made to order in our workshop. Free delivery, ten year guarantee and samples on request.",
+    "metaDescriptionLength": 116,
+    "h1": [
+      "Oak furniture"
+    ],
+    "h1Count": 1,
+    "h2Count": 1,
+    "canonical": "https://good.example/",
+    "metaRobots": null,
+    "noindex": false,
+    "lang": "en",
+    "hasViewport": true,
+    "openGraph": {
+      "title": "Good Shop",
+      "description": null,
+      "image": "https://good.example/og.jpg"
+    },
+    "twitterCard": "summary_large_image",
+    "hreflang": [
+      "de"
+    ],
+    "structuredDataTypes": [
+      "Organization",
+      "Product"
+    ],
+    "invalidJsonLd": 0,
+    "wordCount": 408,
+    "imageCount": 2,
+    "imagesMissingAlt": 0,
+    "internalLinks": 2,
+    "externalLinks": 1,
+    "mixedContent": 0,
+    "score": 97,
+    "aiReadinessScore": 90,
+    "issuesCount": {
+      "critical": 0,
+      "warning": 0,
+      "notice": 1
+    },
+    "issues": [
+      {
+        "code": "ai-bots-blocked",
+        "severity": "notice",
+        "message": "robots.txt blocks AI crawlers: GPTBot, CCBot."
+      }
+    ],
+    "site": {
+      "origin": "https://good.example",
+      "robotsTxt": true,
+      "robotsBlocksAll": false,
+      "sitemapInRobots": true,
+      "sitemapFound": true,
+      "llmsTxt": true,
+      "aiBotsBlocked": [
+        "GPTBot",
+        "CCBot"
+      ]
+    }
+  },
+  {
+    "url": "https://bad.example/",
+    "checkedAt": "2026-12-21T20:05:59+00:00",
+    "finalUrl": "https://bad.example/",
+    "statusCode": 200,
+    "redirects": 0,
+    "responseTimeMs": 0,
+    "contentType": "text/html",
+    "isHtml": true,
+    "title": null,
+    "titleLength": 0,
+    "metaDescription": null,
+    "metaDescriptionLength": 0,
+    "h1": [
+      "One",
+      "Two"
+    ],
+    "h1Count": 2,
+    "h2Count": 0,
+    "canonical": null,
+    "metaRobots": "noindex, nofollow",
+    "noindex": true,
+    "lang": null,
+    "hasViewport": false,
+    "openGraph": {
+      "title": null,
+      "description": null,
+      "image": null
+    },
+    "twitterCard": null,
+    "hreflang": [],
+    "structuredDataTypes": [],
+    "invalidJsonLd": 1,
+    "wordCount": 4,
+    "imageCount": 1,
+    "imagesMissingAlt": 1,
+    "internalLinks": 0,
+    "externalLinks": 0,
+    "mixedContent": 1,
+    "score": 0,
+    "aiReadinessScore": 25,
+    "issuesCount": {
+      "critical": 2,
+      "warning": 5,
+      "notice": 9
+    },
+    "issues": [
+      {
+        "code": "noindex",
+        "severity": "critical",
+        "message": "Page is marked noindex (meta robots or X-Robots-Tag), it will not appear in search."
+      },
+      {
+        "code": "title-missing",
+        "severity": "critical",
+        "message": "No <title> tag."
+      },
+      {
+        "code": "description-missing",
+        "severity": "warning",
+        "message": "No meta description."
+      },
+      {
+        "code": "h1-multiple",
+        "severity": "notice",
+        "message": "2 H1 headings, one is clearer."
+      },
+      {
+        "code": "canonical-missing",
+        "severity": "notice",
+        "message": "No canonical link."
+      },
+      {
+        "code": "viewport-missing",
+        "severity": "warning",
+        "message": "No mobile viewport meta tag."
+      },
+      {
+        "code": "lang-missing",
+        "severity": "notice",
+        "message": "No lang attribute on <html>."
+      },
+      {
+        "code": "img-alt-missing",
+        "severity": "notice",
+        "message": "1 of 1 images have no alt text."
+      },
+      {
+        "code": "thin-content",
+        "severity": "notice",
+        "message": "Only about 4 words of visible text."
+      },
+      {
+        "code": "no-structured-data",
+        "severity": "notice",
+        "message": "No JSON-LD structured data (helps rich results and AI answers)."
+      },
+      {
+        "code": "invalid-json-ld",
+        "severity": "warning",
+        "message": "1 JSON-LD block(s) are not valid JSON."
+      },
+      {
+        "code": "open-graph-incomplete",
+        "severity": "notice",
+        "message": "Open Graph title or image missing, link previews will look plain."
+      },
+      {
+        "code": "mixed-content",
+        "severity": "warning",
+        "message": "1 resources load over plain http on an https page."
+      },
+      {
+        "code": "robots-missing",
+        "severity": "notice",
+        "message": "No robots.txt."
+      },
+      {
+        "code": "sitemap-missing",
+        "severity": "warning",
+        "message": "No XML sitemap found (checked robots.txt and /sitemap.xml)."
+      },
+      {
+        "code": "llms-txt-missing",
+        "severity": "notice",
+        "message": "No /llms.txt for AI assistants."
+      }
+    ],
+    "site": {
+      "origin": "https://bad.example",
+      "robotsTxt": false,
+      "robotsBlocksAll": false,
+      "sitemapInRobots": false,
+      "sitemapFound": false,
+      "llmsTxt": false,
+      "aiBotsBlocked": []
+    }
+  }
+]

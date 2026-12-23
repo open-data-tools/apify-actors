@@ -1,0 +1,143 @@
+{
+  "title": "LinkedIn Ad Library Scraper",
+  "description": "Search the LinkedIn Ad Library by company, keyword or payer, or paste Ad Library URLs. Every ad format, full details, impressions by country and targeting. No login or cookies.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "companies": {
+      "title": "Companies (advertisers)",
+      "type": "array",
+      "description": "Company names, LinkedIn company IDs (for example 1441) or company page URLs (https://www.linkedin.com/company/hubspot/). A numeric ID gives exact results; a name matches every advertiser with that name.",
+      "editor": "stringList",
+      "prefill": ["HubSpot"],
+      "sectionCaption": "What to search"
+    },
+    "keywords": {
+      "title": "Keywords",
+      "type": "array",
+      "description": "Words to look for in the ads. Combined with Companies, each company is searched for each keyword.",
+      "editor": "stringList"
+    },
+    "payers": {
+      "title": "Paid for by",
+      "type": "array",
+      "description": "Search by the entity that paid for the ads, for example an agency name.",
+      "editor": "stringList"
+    },
+    "startUrls": {
+      "title": "Ad Library URLs",
+      "type": "array",
+      "description": "Paste LinkedIn Ad Library search URLs (with your filters already set), single ad URLs (https://www.linkedin.com/ad-library/detail/...) or company page URLs.",
+      "editor": "requestListSources"
+    },
+    "countries": {
+      "title": "Countries",
+      "type": "array",
+      "description": "Two-letter country codes where the ads were shown, for example US, GB, DE. Leave empty for all countries. Applies to Companies, Keywords and Paid for by.",
+      "editor": "stringList",
+      "sectionCaption": "Filters"
+    },
+    "dateRange": {
+      "title": "Date range",
+      "type": "string",
+      "description": "When the ads ran.",
+      "editor": "select",
+      "enum": ["any", "last-30-days", "current-month", "current-year", "last-year", "custom-date-range"],
+      "enumTitles": ["Any time", "Last 30 days", "This month", "This year", "Last year", "Custom dates (below)"],
+      "default": "any"
+    },
+    "startDate": {
+      "title": "From date",
+      "type": "string",
+      "description": "Used with Custom dates. Format YYYY-MM-DD.",
+      "editor": "datepicker"
+    },
+    "endDate": {
+      "title": "To date",
+      "type": "string",
+      "description": "Used with Custom dates. Format YYYY-MM-DD.",
+      "editor": "datepicker"
+    },
+    "formats": {
+      "title": "Ad formats",
+      "type": "array",
+      "description": "Keep only these formats. Leave empty for all.",
+      "editor": "select",
+      "items": {
+        "type": "string",
+        "enum": ["SINGLE_IMAGE", "VIDEO", "CAROUSEL", "DOCUMENT", "TEXT", "MESSAGE", "CONVERSATION", "SPOTLIGHT", "FOLLOWER", "JOB", "EVENT", "ARTICLE"],
+        "enumTitles": ["Single image", "Video", "Carousel", "Document", "Text", "Message", "Conversation", "Spotlight", "Follower", "Job", "Event", "Article"]
+      }
+    },
+    "activeOnly": {
+      "title": "Only ads that are running now",
+      "type": "boolean",
+      "description": "Keep ads whose run date reaches today. Needs ad details.",
+      "default": false
+    },
+    "minImpressions": {
+      "title": "Minimum impressions",
+      "type": "integer",
+      "description": "Keep ads whose impression range reaches at least this number (for example 10000). Needs ad details.",
+      "minimum": 0
+    },
+    "thoughtLeaderOnly": {
+      "title": "Only thought leader ads",
+      "type": "boolean",
+      "description": "Keep ads posted from an employee's or founder's personal profile.",
+      "default": false
+    },
+    "includeDetails": {
+      "title": "Include ad details",
+      "type": "boolean",
+      "description": "Open every ad to get the payer, run dates, impressions by country, targeting, full text, video files and carousel cards. Turn off for a cheaper, faster list.",
+      "default": true,
+      "sectionCaption": "Output and limits"
+    },
+    "maxAds": {
+      "title": "Maximum ads in total",
+      "type": "integer",
+      "description": "Stop after this many ads. 0 means no limit.",
+      "default": 100,
+      "prefill": 50,
+      "minimum": 0
+    },
+    "maxAdsPerSearch": {
+      "title": "Maximum ads per search",
+      "type": "integer",
+      "description": "Stop each company, keyword or URL after this many ads. 0 means no limit.",
+      "default": 0,
+      "minimum": 0
+    },
+    "onlyNewAds": {
+      "title": "Only new ads (monitor mode)",
+      "type": "boolean",
+      "description": "Skip ads that an earlier run with the same searches already returned. Schedule the Actor daily to get only fresh competitor ads.",
+      "default": false,
+      "sectionCaption": "Monitoring"
+    },
+    "monitorName": {
+      "title": "Monitor name",
+      "type": "string",
+      "description": "Optional. Runs with the same monitor name share their memory of seen ads, even if the searches change.",
+      "editor": "textfield"
+    },
+    "maxConcurrency": {
+      "title": "Parallel ad pages",
+      "type": "integer",
+      "description": "How many ad pages to open at once.",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 20,
+      "sectionCaption": "Advanced"
+    },
+    "proxyConfiguration": {
+      "title": "Proxy",
+      "type": "object",
+      "description": "LinkedIn limits fast requests from one address. Apify Proxy spreads them out.",
+      "editor": "proxy",
+      "default": {"useApifyProxy": true},
+      "prefill": {"useApifyProxy": true}
+    }
+  }
+}

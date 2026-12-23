@@ -1,0 +1,297 @@
+[
+ {
+  "_id": "6b27787d20f43ff314c3b500",
+  "_score": null,
+  "ownershipType": "state",
+  "assetHolder": {
+   "identifier": {
+    "legalName": {
+     "en_US": "",
+     "uk_UA": "СУМСЬКА РАЙОННА ДЕРЖАВНА ЛІКАРНЯ ВЕТЕРИНАРНОЇ МЕДИЦИНИ"
+    },
+    "scheme": "UA-EDR",
+    "id": "21106889"
+   },
+   "address": {
+    "postalCode": "42356",
+    "locality": {
+     "en_US": "",
+     "uk_UA": "Сумський р-н, село Нижня Сироватка"
+    },
+    "region": {
+     "en_US": "",
+     "uk_UA": "Сумська область"
+    }
+   },
+   "contactPoint": {
+    "name": {
+     "uk_UA": "[REDACTED PERSON IN FIXTURE]"
+    },
+    "telephone": "+380000000000",
+    "email": "redacted@example.com"
+   },
+   "name": {
+    "en_US": "",
+    "uk_UA": "СУМСЬКА РАЙОННА ДЕРЖАВНА ЛІКАРНЯ ВЕТЕРИНАРНОЇ МЕДИЦИНИ"
+   }
+  },
+  "documents": [
+   {
+    "datePublished": "2026-12-20T06:41:01.479000Z",
+    "documentType": "illustration",
+    "_ds_scope": "public",
+    "format": "image/jpeg",
+    "dateModified": "2026-12-20T06:41:01.479000Z",
+    "id": "bc29b4fabc0a427ebba7b42f957ee2d7",
+    "title": {
+     "uk_UA": "зображення_viber_2025-10-13_08-23-02-881.jpg"
+    },
+    "url": "https://procedure.prozorro.sale/api/documents/public/c5defce9ba31432dbf8c7a3b42bf9203",
+    "documentOf": "asset",
+    "_ds_id": "c5defce9ba31432dbf8c7a3b42bf9203"
+   },
+   {
+    "datePublished": "2026-12-20T06:41:01.479000Z",
+    "documentType": "illustration",
+    "_ds_scope": "public",
+    "format": "image/jpeg",
+    "dateModified": "2026-12-20T06:41:01.479000Z",
+    "id": "849c4abd69774939956c3d8ef339a45a",
+    "title": {
+     "uk_UA": "IMG-1aaa70897380c2c463671ac77eda7a09-V — копия (2).jpg"
+    },
+    "url": "https://procedure.prozorro.sale/api/documents/public/37e89fbacae049e781ae64a261ca12f5",
+    "documentOf": "asset",
+    "_ds_id": "37e89fbacae049e781ae64a261ca12f5"
+   },
+   {
+    "datePublished": "2026-12-20T06:41:01.479000Z",
+    "documentType": "technicalSpecifications",
+    "_ds_scope": "public",
+    "format": "application/pdf",
+    "dateModified": "2026-12-20T06:41:01.479000Z",
+    "id": "638a530513e145d6a37ec99c824ad6ab",
+    "title": {
+     "uk_UA": "Витяг Улянівка.pdf"
+    },
+    "url": "https://procedure.prozorro.sale/api/documents/public/d3e9d6528e0047e1b845824ad09af218",
+    "documentOf": "asset",
+    "_ds_id": "d3e9d6528e0047e1b845824ad09af218"
+   },
+   {
+    "datePublished": "2026-12-20T06:41:01.479000Z",
+    "documentType": "notice",
+    "_ds_scope": "public",
+    "format": "application/msword",
+    "dateModified": "2026-12-20T06:41:01.479000Z",
+    "id": "ecce8a5a911d429b9b03d5ed21d15887",
+    "title": {
+     "uk_UA": "Інформ повідомл Улянівка грудень 2026.doc"
+    },
+    "url": "https://procedure.prozorro.sale/api/documents/public/b659220ff2474c4788121e58e594c722",
+    "documentOf": "asset",
+    "_ds_id": "b659220ff2474c4788121e58e594c722"
+   }
+  ],
+  "accessDetails": {
+   "uk_UA": "у робочі дні з 8-00 до 16-00 за адресою: Сумська обл., Сумський р-н, с-ще Улянівка, вул. Ситника, буд. 10, приміщення №1"
+  },
+  "bankAccounts": [
+   {
+    "accountType": "guarantee",
+    "accounts": [
+     {
+      "accountIdentifications": [
+       {
+        "scheme": "UA-IBAN",
+        "id": "UA448201720355599003000018853"
+       }
+      ],
+      "accountHolder": {
+       "identifier": {
+        "legalName": {
+         "uk_UA": "Регіональне відділення Фонду державного майна України по Полтавській та Сумській областях"
+        },
+        "scheme": "UA-EDR",
+        "id": "42769539"
+       }
+      },
+      "currency": "UAH"
+     }
+    ]
+   },
+   {
+    "accountType": "payment",
+    "accounts": [
+     {
+      "accountIdentifications": [
+       {
+        "scheme": "UA-IBAN",
+        "id": "UA448201720355599003000018853"
+       }
+      ],
+      "accountHolder": {
+       "identifier": {
+        "legalName": {
+         "uk_UA": "Регіональне відділення Фонду державного майна України по Полтавській та Сумській областях"
+        },
+        "scheme": "UA-EDR",
+        "id": "42769539"
+       }
+      },
+      "currency": "UAH"
+     }
+    ]
+   }
+  ],
+  "description": {
+   "uk_UA": "Приміщення (літ. А-1) площею 199,6 кв. м, cклад (літ. Б) площею 15,7 кв. м, гараж (літ. Г) площею 83,3 кв. м, убиральня (літ. У), колодязь (літ. К), огорожа № 1-3, за адресою: Сумська область, Сумський район, смт Улянівка, вул. Ситника, 10, приміщення № 1."
+  },
+  "guarantee": {
+   "amount": 147460.0,
+   "currency": "UAH"
+  },
+  "title": {
+   "uk_UA": "Приміщення (літ. А-1) площею 199,6 кв. м, cклад (літ. Б) площею 15,7 кв. м, гараж (літ. Г) площею 83,3 кв. м, убиральня (літ. У), колодязь (літ. К), огорожа № 1-3"
+  },
+  "contracts": [],
+  "sellingMethod": "smallPrivatization-english",
+  "valueAddedTaxCharged": true,
+  "auctionPeriod": {
+   "startDate": "2027-01-11T10:50:00.000000Z"
+  },
+  "previousAuctionId": "SPD001-UA-20261203-01189",
+  "tenderPeriod": {
+   "endDate": "2027-01-10T18:00:00.000000Z",
+   "startDate": "2026-12-20T06:41:01.482000Z"
+  },
+  "value": {
+   "amount": 737300.0,
+   "valueAddedTaxIncluded": false,
+   "currency": "UAH"
+  },
+  "owner": "sale.uub.com.ua",
+  "minimalStep": {
+   "amount": 7373.0,
+   "currency": "UAH"
+  },
+  "registrationFee": {
+   "amount": 1729.4,
+   "currency": "UAH"
+  },
+  "saleCondition": "yes",
+  "dateModified": "2026-12-20T06:41:01.487000Z",
+  "datePublished": "2026-12-20T06:41:01.477000Z",
+  "cancellations": [],
+  "auctionId": "SPE001-UA-20261220-97612",
+  "disqualifiedBids": [],
+  "metaInfo": {
+   "directions": [
+    "sellOut"
+   ],
+   "categories": [
+    "commercialSale"
+   ],
+   "auctionTypes": [
+    "english"
+   ]
+  },
+  "sellingEntity": {
+   "identifier": {
+    "legalName": {
+     "en_US": "",
+     "uk_UA": "РЕГІОНАЛЬНЕ ВІДДІЛЕННЯ ФОНДУ ДЕРЖАВНОГО МАЙНА УКРАЇНИ ПО ПОЛТАВСЬКІЙ ТА СУМСЬКІЙ ОБЛАСТЯХ"
+    },
+    "scheme": "UA-EDR",
+    "id": "42769539"
+   },
+   "address": {
+    "streetAddress": {
+     "uk_UA": "вул.Небесної Сотні, 1/23"
+    },
+    "postalCode": "36014",
+    "locality": {
+     "en_US": "",
+     "uk_UA": "м.Полтава"
+    },
+    "countryName": {
+     "uk_UA": "Україна"
+    },
+    "region": {
+     "en_US": "",
+     "uk_UA": "Полтавська область"
+    }
+   },
+   "contactPoint": {
+    "name": {
+     "uk_UA": "[REDACTED PERSON IN FIXTURE]"
+    },
+    "telephone": "+380000000000",
+    "email": "redacted@example.com"
+   },
+   "name": {
+    "en_US": "",
+    "uk_UA": "РЕГІОНАЛЬНЕ ВІДДІЛЕННЯ ФОНДУ ДЕРЖАВНОГО МАЙНА УКРАЇНИ ПО ПОЛТАВСЬКІЙ ТА СУМСЬКІЙ ОБЛАСТЯХ"
+   }
+  },
+  "awards": [],
+  "minNumberOfQualifiedBids": 1,
+  "tenderAttempts": 1,
+  "items": [
+   {
+    "additionalClassifications": [
+     {
+      "scheme": "dm",
+      "description": {
+       "en_US": "Іndividual immovable asset",
+       "uk_UA": "Окреме нерухоме майно"
+      },
+      "id": "101"
+     }
+    ],
+    "unit": {
+     "code": "H87",
+     "name": {
+      "en_US": "piece",
+      "uk_UA": "штуки"
+     }
+    },
+    "quantity": 6.0,
+    "address": {
+     "streetAddress": {
+      "uk_UA": "приміщення № 1, вул. Ситника, 10, Улянівка, Білопільський район"
+     },
+     "postalCode": "41856",
+     "locality": {
+      "uk_UA": "УЛЯНІВКА"
+     },
+     "countryName": {
+      "uk_UA": "Україна"
+     },
+     "region": {
+      "uk_UA": "Сумська область"
+     }
+    },
+    "smallPrivatizationItemType": "assets",
+    "description": {
+     "uk_UA": "Приміщення (літ. А-1) площею 199,6 кв. м, cклад (літ. Б) площею 15,7 кв. м, гараж (літ. Г) площею 83,3 кв. м, убиральня (літ. У), колодязь (літ. К), огорожа № 1-3, за адресою: Сумська область, Сумський район, смт Улянівка, вул. Ситника, 10, приміщення № 1."
+    },
+    "location": {
+     "elevation": "6",
+     "latitude": "50.9759081",
+     "longitude": "34.2926313"
+    },
+    "id": "b9c338a75a8f4da2bd9ce1227aaca77f",
+    "classification": {
+     "scheme": "CAV",
+     "description": {
+      "en_US": "Administrative office property",
+      "uk_UA": "Адміністративно-офісна нерухомість"
+     },
+     "id": "04230000-9"
+    }
+   }
+  ],
+  "status": "active_tendering"
+ }
+]

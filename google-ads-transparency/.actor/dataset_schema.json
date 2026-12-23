@@ -1,0 +1,39 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": {"fields": ["adUrl", "advertiserName", "domain", "format", "headline", "description", "imageUrl", "youtubeUrl", "firstShown", "lastShown", "daysShown", "isActive", "regionCodes"]},
+      "display": {"component": "table", "properties": {
+        "adUrl": {"label": "Ad", "format": "link"},
+        "advertiserName": {"label": "Advertiser"},
+        "domain": {"label": "Domain"},
+        "format": {"label": "Format"},
+        "headline": {"label": "Headline"},
+        "description": {"label": "Description"},
+        "imageUrl": {"label": "Image", "format": "image"},
+        "youtubeUrl": {"label": "YouTube", "format": "link"},
+        "firstShown": {"label": "First shown", "format": "date"},
+        "lastShown": {"label": "Last shown", "format": "date"},
+        "daysShown": {"label": "Days", "format": "number"},
+        "isActive": {"label": "Running", "format": "boolean"},
+        "regionCodes": {"label": "Regions", "format": "array"}
+      }}
+    },
+    "reach": {
+      "title": "Regions & targeting",
+      "transformation": {"fields": ["adUrl", "advertiserName", "regions", "impressionsMin", "impressionsMax", "impressionsByPlatform", "targeting", "topicId"]},
+      "display": {"component": "table", "properties": {
+        "adUrl": {"label": "Ad", "format": "link"},
+        "advertiserName": {"label": "Advertiser"},
+        "regions": {"label": "Regions", "format": "array"},
+        "impressionsMin": {"label": "Impressions min", "format": "number"},
+        "impressionsMax": {"label": "Impressions max", "format": "number"},
+        "impressionsByPlatform": {"label": "By platform", "format": "array"},
+        "targeting": {"label": "Targeting", "format": "object"},
+        "topicId": {"label": "Topic ID", "format": "number"}
+      }}
+    }
+  }
+}

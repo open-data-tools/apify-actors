@@ -1,0 +1,63 @@
+{
+  "title": "Bulk URL status check",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "URLs to check",
+      "type": "array",
+      "description": "Full addresses, one per line. 'https://' is added if missing. Duplicates are removed.",
+      "editor": "stringList",
+      "prefill": [
+        "https://apify.com",
+        "http://apify.com/store",
+        "https://apify.com/this-page-does-not-exist"
+      ]
+    },
+    "followRedirects": {
+      "title": "Follow redirects",
+      "type": "boolean",
+      "description": "Follow 3xx redirects and record every hop. Turn off to get only the first response.",
+      "default": true
+    },
+    "maxRedirects": {
+      "title": "Maximum redirects",
+      "type": "integer",
+      "description": "Stop following after this many hops (the URL is then marked as too many redirects).",
+      "default": 10,
+      "minimum": 1,
+      "maximum": 30
+    },
+    "useHeadRequests": {
+      "title": "Try HEAD first",
+      "type": "boolean",
+      "description": "Send a light HEAD request first and fall back to GET only when the server rejects HEAD. Faster and cheaper. Turn off if a site answers HEAD differently from GET.",
+      "default": true
+    },
+    "timeoutSecs": {
+      "title": "Timeout per request (seconds)",
+      "type": "integer",
+      "description": "How long to wait for each server response before marking the URL as timed out.",
+      "default": 20,
+      "minimum": 3,
+      "maximum": 120
+    },
+    "maxConcurrency": {
+      "title": "Parallel checks",
+      "type": "integer",
+      "description": "How many URLs to check at the same time.",
+      "default": 20,
+      "minimum": 1,
+      "maximum": 100
+    },
+    "userAgent": {
+      "title": "User-Agent (optional)",
+      "type": "string",
+      "description": "Custom User-Agent header. Leave empty for a common desktop browser string.",
+      "editor": "textfield"
+    }
+  },
+  "required": [
+    "urls"
+  ]
+}

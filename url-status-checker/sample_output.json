@@ -1,0 +1,54 @@
+[
+  {
+    "url": "http://old-shop.example",
+    "statusCode": 301,
+    "finalUrl": "https://shop.example/landing",
+    "finalStatusCode": 200,
+    "redirectCount": 3,
+    "redirectChain": [
+      {
+        "url": "http://old-shop.example",
+        "statusCode": 301,
+        "location": "https://old-shop.example/"
+      },
+      {
+        "url": "https://old-shop.example/",
+        "statusCode": 302,
+        "location": "https://old-shop.example/new-page"
+      },
+      {
+        "url": "https://old-shop.example/new-page",
+        "statusCode": 308,
+        "location": "https://shop.example/landing"
+      }
+    ],
+    "isRedirect": true,
+    "isRedirectLoop": false,
+    "isBroken": false,
+    "responseTimeMs": 1,
+    "contentType": "text/html",
+    "contentLength": 1234,
+    "server": "nginx",
+    "method": "HEAD",
+    "error": null,
+    "checkedAt": "2026-12-21T15:45:19Z"
+  },
+  {
+    "url": "https://shop.example/x",
+    "statusCode": 404,
+    "finalUrl": "https://shop.example/x",
+    "finalStatusCode": 404,
+    "redirectCount": 0,
+    "redirectChain": [],
+    "isRedirect": false,
+    "isRedirectLoop": false,
+    "isBroken": true,
+    "responseTimeMs": 0,
+    "contentType": "text/html",
+    "contentLength": null,
+    "server": null,
+    "method": "GET",
+    "error": null,
+    "checkedAt": "2026-12-21T15:45:19Z"
+  }
+]

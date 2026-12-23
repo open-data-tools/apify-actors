@@ -1,0 +1,17 @@
+{
+  "actorSpecification": 1,
+  "name": "prozorro-sale-auctions",
+  "title": "Prozorro.Sale Auctions Scraper (Ukraine) - Property, Land & Privatization",
+  "description": "Scrape Ukrainian state and bank asset auctions from Prozorro.Sale: privatization, land, property lease, bank assets. Filter by region, price, area, CAV code and organizer. Winners, price per sq m/ha, Telegram alerts.",
+  "version": "0.2",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "python-start"
+  },
+  "input": "./input_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile",
+  "output": "./output_schema.json"
+}

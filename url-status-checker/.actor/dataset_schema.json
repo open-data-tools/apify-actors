@@ -1,0 +1,25 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": {
+        "fields": ["url", "statusCode", "finalStatusCode", "finalUrl", "redirectCount", "isBroken", "isRedirectLoop", "responseTimeMs", "contentType", "error"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "url": { "label": "URL", "format": "link" },
+          "statusCode": { "label": "Status", "format": "number" },
+          "finalStatusCode": { "label": "Final status", "format": "number" },
+          "finalUrl": { "label": "Final URL", "format": "link" },
+          "redirectCount": { "label": "Redirects", "format": "number" },
+          "isBroken": { "label": "Broken", "format": "boolean" },
+          "isRedirectLoop": { "label": "Loop", "format": "boolean" },
+          "responseTimeMs": { "label": "Time, ms", "format": "number" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "URL check results",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Results",
+      "description": "One row per URL checked by this run.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

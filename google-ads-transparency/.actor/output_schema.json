@@ -1,0 +1,18 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Google ads",
+  "properties": {
+    "ads": {
+      "type": "string",
+      "title": "Ads",
+      "description": "All ads saved by this run, with regions, dates, impressions and targeting.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "overview": {
+      "type": "string",
+      "title": "Overview table",
+      "description": "The same ads in the Overview view.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    }
+  }
+}

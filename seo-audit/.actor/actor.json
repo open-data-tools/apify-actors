@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "name": "seo-audit-ai-readiness",
+  "title": "SEO Audit & AI Search Readiness Checker",
+  "description": "Audit pages for on-page SEO (title, meta description, H1, canonical, noindex, structured data, alt text, Open Graph, mixed content) and AI search readiness (llms.txt, AI crawlers blocked in robots.txt). Each page gets a 0-100 score and a plain list of issues.",
+  "version": "0.1",
+  "buildTag": "latest",
+  "defaultMemoryMbytes": 512,
+  "input": "./input_schema.json",
+  "storages": { "dataset": "./dataset_schema.json" },
+  "dockerfile": "../Dockerfile",
+  "output": "./output_schema.json"
+}

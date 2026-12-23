@@ -1,0 +1,12 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Prozorro.Sale auctions",
+  "properties": {
+    "auctions": {
+      "type": "string",
+      "title": "Auctions",
+      "description": "All auctions saved by this run.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

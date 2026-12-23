@@ -1,0 +1,51 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": {"fields": ["adUrl", "advertiserName", "format", "headline", "body", "paidBy", "startDate", "endDate", "daysRunning", "isActive", "impressions", "clickUrl"]},
+      "display": {"component": "table", "properties": {
+        "adUrl": {"label": "Ad", "format": "link"},
+        "advertiserName": {"label": "Advertiser"},
+        "format": {"label": "Format"},
+        "headline": {"label": "Headline"},
+        "body": {"label": "Text"},
+        "paidBy": {"label": "Paid by"},
+        "startDate": {"label": "From"},
+        "endDate": {"label": "To"},
+        "daysRunning": {"label": "Days", "format": "number"},
+        "isActive": {"label": "Running", "format": "boolean"},
+        "impressions": {"label": "Impressions"},
+        "clickUrl": {"label": "Destination", "format": "link"}
+      }}
+    },
+    "media": {
+      "title": "Creatives",
+      "transformation": {"fields": ["adUrl", "advertiserName", "format", "imageUrls", "video", "document", "carouselCards", "ctas"]},
+      "display": {"component": "table", "properties": {
+        "adUrl": {"label": "Ad", "format": "link"},
+        "advertiserName": {"label": "Advertiser"},
+        "format": {"label": "Format"},
+        "imageUrls": {"label": "Images", "format": "array"},
+        "video": {"label": "Video", "format": "object"},
+        "document": {"label": "Document", "format": "object"},
+        "carouselCards": {"label": "Carousel cards", "format": "array"},
+        "ctas": {"label": "Buttons", "format": "array"}
+      }}
+    },
+    "reach": {
+      "title": "Reach & targeting",
+      "transformation": {"fields": ["adUrl", "advertiserName", "impressions", "impressionsMin", "impressionsMax", "impressionsByCountry", "targeting"]},
+      "display": {"component": "table", "properties": {
+        "adUrl": {"label": "Ad", "format": "link"},
+        "advertiserName": {"label": "Advertiser"},
+        "impressions": {"label": "Impressions"},
+        "impressionsMin": {"label": "Min", "format": "number"},
+        "impressionsMax": {"label": "Max", "format": "number"},
+        "impressionsByCountry": {"label": "By country", "format": "array"},
+        "targeting": {"label": "Targeting", "format": "object"}
+      }}
+    }
+  }
+}
